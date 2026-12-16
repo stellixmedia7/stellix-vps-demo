@@ -1,1 +1,1 @@
-# stellix-vps-demo
+Free VPS demo
